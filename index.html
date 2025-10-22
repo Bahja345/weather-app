@@ -1,0 +1,41 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="weather-card">
+    <form>
+      <input type="text" id="inputValue" placeholder="enter city name">
+      <button id="search"></button>
+    </form>
+    <div class="location" id="cityname">New York, US</div>
+
+    <div class="weather-icon" id="weatherIcon">⛅</div>
+    <div class="temp" id="temp">29°C</div>
+    <div class="condition" id="description">Mostly Sunny</div>
+
+    <div class="details" id="details">
+      <div>
+        💨
+        <span id="wind">8 km/h</span>
+      </div>
+      <div>
+        💧
+        <span id="humid">59%</span>
+      </div>
+      <div>
+        ☔
+        <span id="pressure">17%</span>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
